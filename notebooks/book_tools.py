@@ -17,12 +17,12 @@ import re
 import requests
 from PIL import Image
 
-VERSION = "1.0"
+VERSION = "1.1"
 
 SD_MODEL = "gcuomo/stable-diffusion-v1-5"  # Our public mirror of Stable Diffusion 1.5
 OPENAI_IMAGE_MODEL = "gpt-image-2"
 DIAGRAM_MODEL = "gpt-5-mini"               # Tidies outlines when ai=True
-FIGURE_SIZE = (2400, 1200)                 # 2:1 at print resolution
+FIGURE_SIZE = (2400, 1200)                 # Default figure: 2:1 at print resolution
 
 _sd_pipes = {}  # Stable Diffusion loads once per session, then is reused
 
@@ -109,16 +109,17 @@ def _versions(folder, suffix):
 
 
 def byo_image(prompt, model="sd", image=None, figure=None, negative=None,
-               strength=0.5, seed=7, quality="medium"):
+               strength=0.5, seed=7, quality="medium", size=FIGURE_SIZE):
     """Make one image with Stable Diffusion (model="sd") or gpt-image-2 (model="openai").
 
     image:    optional start image: a file, a URL, an earlier result, or, with
               figure set, "last" or a version such as "v2"
     figure:   name such as "f01001". Each run saves the next version in that
-              folder: vN.png (2:1 at print size), vN_raw.png (input for later
+              folder: vN.png (padded to size), vN_raw.png (input for later
               runs), and a line in recipe.txt so the final recipe is on record
     negative, strength, seed: Stable Diffusion only (OpenAI ignores them)
     quality:  OpenAI only: "low", "medium", or "high" (higher costs more)
+    size:     saved figure size in pixels; the default is 2:1, (2400, 1600) is 3:2
     """
     source = image if isinstance(image, str) or image is None else "earlier result"
     if figure and isinstance(image, str) and re.fullmatch(r"last|v\d+", image):
@@ -136,17 +137,17 @@ def byo_image(prompt, model="sd", image=None, figure=None, negative=None,
     else:
         raise ValueError('model must be "sd" or "openai"')
 
-    shown = fit(img, *FIGURE_SIZE)
+    shown = fit(img, *size)
     if figure:
         n = 1 + max(_versions(figure, "_raw.png") or [0])
         img.save(os.path.join(figure, f"v{n}_raw.png"))
         shown.save(os.path.join(figure, f"v{n}.png"))
         settings = (f"strength={strength} seed={seed} negative={negative!r}"
-                    if model == "sd" else f"quality={quality}")
+                    if model == "sd" else f"quality={quality}") + f" size={size[0]}x{size[1]}"
         with open(os.path.join(figure, "recipe.txt"), "a") as log:
             log.write(f"v{n}: model={model} image={source} {settings}\n"
                       f"    prompt={prompt!r}\n")
-        print(f"Saved {figure}/v{n}.png ({FIGURE_SIZE[0]}x{FIGURE_SIZE[1]})")
+        print(f"Saved {figure}/v{n}.png ({size[0]}x{size[1]})")
     try:
         from IPython.display import display
         display(shown)
