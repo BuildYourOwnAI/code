@@ -32,525 +32,735 @@ a:hover { text-decoration: underline; }
 <td><a href="https://github.com/huggingface/accelerate" target="_blank">Accelerate</a></td>
 <td>Hugging Face</td>
 <td>2021</td>
-<td>11</td>
-<td>A lightweight wrapper for managing multi-GPU, mixed-precision, and distributed training across PyTorch models. Simplifies scaling code from single device to full infrastructure.</td>
+<td>8, 12</td>
+<td>A lightweight wrapper that runs the same PyTorch training code on one GPU, many GPUs, or mixed precision.</td>
 </tr>
 <tr>
-<td><a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache 2.0 License</a></td>
+<td><a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache License 2.0</a></td>
 <td>Apache Software Foundation</td>
 <td>2004</td>
 <td>14</td>
-<td>An open-source license that supports commercial and academic use while protecting contributors with an explicit grant of patent rights.</td>
+<td>A permissive license that allows commercial use and adds an explicit grant of patent rights from contributors.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/google-research/bert" target="_blank">BERT</a></td>
+<td>Google AI Language (Devlin et al.)</td>
+<td>2018</td>
+<td>7, 8, 12</td>
+<td>An encoder-only transformer pretrained to understand text, compared with T5 for the LIAR classifier.</td>
 </tr>
 <tr>
 <td><a href="https://aclanthology.org/P02-1040/" target="_blank">BLEU</a></td>
 <td>Kishore Papineni et al. (IBM Research)</td>
 <td>2002</td>
 <td>12</td>
-<td>A foundational benchmark in machine translation, measuring how closely machine output matches human references using n-gram overlap. Still widely used today.</td>
+<td>A machine translation metric that scores output by its n-gram overlap with human references.</td>
 </tr>
 <tr>
-<td><a href="https://bigscience.huggingface.co" target="_blank">BLOOM</a></td>
-<td>BigScience Workshop (hosted by Hugging Face)</td>
-<td>2022</td>
-<td>1, F</td>
-<td>A large-scale multilingual language model developed by over 1,000 researchers, showcasing collaborative open science in AI development.</td>
+<td><a href="https://raw.githubusercontent.com/buildyourownai/code/main/datasets/byoai_liar.csv" target="_blank">BYOAI_LIAR Dataset</a></td>
+<td>José de Jesús and Jerry Cuomo</td>
+<td>2025</td>
+<td>12</td>
+<td>Our variation of LIAR: about 5,000 statements generated from this book’s chapters, each with one of the six LIAR truth labels.</td>
 </tr>
 <tr>
-<td><a href="https://www.trychroma.com" target="_blank">ChromaDB</a></td>
-<td>Chroma</td>
+<td><a href="https://github.com/PyCQA/bandit" target="_blank">Bandit</a></td>
+<td>PyCQA (started in the OpenStack Security Project)</td>
+<td>2015</td>
+<td>10</td>
+<td>A static analyzer that scans Python code, including AI-generated code, for common security issues.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mlfoundations/open_clip" target="_blank">CLIP / OpenCLIP</a></td>
+<td>OpenAI (CLIP); LAION and collaborators (OpenCLIP)</td>
 <td>2021</td>
+<td>8</td>
+<td>Models that map images and text into one embedding space; OpenCLIP is the open reimplementation.</td>
+</tr>
+<tr>
+<td><a href="https://cocodataset.org/" target="_blank">COCO Dataset</a></td>
+<td>Microsoft (Lin et al.)</td>
+<td>2014</td>
+<td>6</td>
+<td>A large image dataset with 80 object categories, used to train the YOLO models.</td>
+</tr>
+<tr>
+<td><a href="https://www.trychroma.com/" target="_blank">ChromaDB</a></td>
+<td>Chroma</td>
+<td>2022</td>
 <td>2</td>
-<td>An open-source vector database optimized for embedding-based retrieval, used to power RAG workflows with semantically indexed story plots.</td>
+<td>A developer-friendly vector database for storing and retrieving embeddings, presented as a RAG option.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/cleanlab/cleanlab" target="_blank">Cleanlab</a></td>
-<td>Cleanlab Team</td>
-<td>2020</td>
-<td>12, 13</td>
-<td>A library for finding mislabeled or noisy data in ML datasets, referenced as a tool for catching upstream training vulnerabilities.</td>
+<td>Curtis Northcutt et al. (MIT; now Cleanlab Inc.)</td>
+<td>2019</td>
+<td>10</td>
+<td>A library that finds mislabeled and outlier examples in training data, suggested for catching data poisoning.</td>
 </tr>
 <tr>
-<td><a href="https://docs.crewai.com" target="_blank">CrewAI</a></td>
+<td><a href="https://cogment.ai/" target="_blank">Cogment</a></td>
+<td>AI Redefined</td>
+<td>2021</td>
+<td>10</td>
+<td>A framework for training and running systems where humans and AI agents act together, suggested for human-in-the-loop work.</td>
+</tr>
+<tr>
+<td><a href="https://creativecommons.org/licenses/" target="_blank">Creative Commons Licenses</a></td>
+<td>Creative Commons</td>
+<td>2002</td>
+<td>2, 14</td>
+<td>A family of licenses for content such as datasets and documentation, from CC0 (no restrictions) to CC BY-NC (no commercial use).</td>
+</tr>
+<tr>
+<td><a href="https://docs.crewai.com/" target="_blank">CrewAI</a></td>
 <td>João Moura</td>
-<td>2024</td>
-<td>14, 9, F</td>
-<td>A multi-agent orchestration framework built on LangChain, allowing AI agents to collaborate through structured roles, tasks, and flows in real-time applications.</td>
+<td>2023</td>
+<td>F, 1, 9, 10, 14</td>
+<td>A multi-agent framework where AI agents work as a crew with roles, goals, and tasks; it built the book’s glossary.</td>
 </tr>
 <tr>
-<td><a href="https://dvc.org" target="_blank">DVC (Data Version Control)</a></td>
-<td>Iterative.ai</td>
+<td><a href="https://cyclonedx.org/" target="_blank">CycloneDX</a></td>
+<td>OWASP Foundation</td>
 <td>2017</td>
-<td>13</td>
-<td>A version control system for datasets and models, helping trace data lineage and support transparency in AI workflows.</td>
+<td>10</td>
+<td>A bill-of-materials standard that can record the models, data, and libraries an AI system depends on.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/docs/hub/datasets" target="_blank">Datasets Library</a></td>
+<td><a href="https://huggingface.co/docs/datasets" target="_blank">Datasets (Hugging Face)</a></td>
 <td>Hugging Face</td>
 <td>2020</td>
-<td>12, 9, F</td>
-<td>A hub of curated datasets for NLP, vision, and multimodal AI, designed for easy integration and reproducibility in training pipelines.</td>
+<td>7, 9, 10</td>
+<td>A library for loading, streaming, and processing datasets from the Hugging Face Hub with a few lines of code.</td>
+</tr>
+<tr>
+<td><a href="https://pytorch.org/vision/stable/models/deeplabv3.html" target="_blank">DeepLabV3</a></td>
+<td>Google Research (Chen et al.)</td>
+<td>2017</td>
+<td>6</td>
+<td>A CNN for semantic segmentation that labels every pixel of an image, used through torchvision.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/zerosumAI/deepsafe" target="_blank">DeepSafe</a></td>
 <td>DeepSafe Team</td>
 <td>2021</td>
 <td>11</td>
-<td>An open-source deepfake detection platform supporting modular plug-in models for assessing media authenticity.</td>
+<td>An open source deepfake detection platform that runs plug-in detector models against media.</td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/deepseek-ai" target="_blank">DeepSeek</a></td>
+<td>DeepSeek</td>
+<td>2023</td>
+<td>2, 12</td>
+<td>A family of open-weight LLMs, including the R1 reasoning model, available through Hugging Face.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/zerofox-oss/deepstar" target="_blank">Deepstar</a></td>
 <td>ZeroFox</td>
-<td>2022</td>
+<td>2019</td>
 <td>11</td>
-<td>A toolkit for testing and improving deepfake detection models, with a focus on evaluating visual inconsistencies in manipulated video.</td>
+<td>A toolkit for building and testing deepfake video detectors.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/huggingface/diffusers" target="_blank">Diffusers</a></td>
+<td>Hugging Face</td>
+<td>2022</td>
+<td>8</td>
+<td>A library of pretrained diffusion pipelines for generating images and video, used for the text-to-image and text-to-video examples.</td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/distilbert/distilbert-base-uncased" target="_blank">DistilBERT</a></td>
+<td>Hugging Face (Sanh et al.)</td>
+<td>2019</td>
+<td>7, 10</td>
+<td>A smaller, faster version of BERT, fine-tuned to spot prompt injection and used for sentiment analysis.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/facebookresearch/faiss" target="_blank">FAISS</a></td>
 <td>Meta AI</td>
 <td>2017</td>
 <td>2</td>
-<td>A library for efficient similarity search on dense vectors, noted as a performant option for high-scale RAG systems.</td>
+<td>A library for fast similarity search over embeddings, used as the in-memory vector store for the book’s RAG example.</td>
 </tr>
 <tr>
-<td><a href="https://fairlearn.org" target="_blank">Fairlearn</a></td>
+<td><a href="https://huggingface.co/google/flan-t5-large" target="_blank">FLAN-T5</a></td>
+<td>Google Research</td>
+<td>2022</td>
+<td>8</td>
+<td>An instruction-tuned version of T5 that follows prompts such as “summarize,” used for summarization.</td>
+</tr>
+<tr>
+<td><a href="https://fairlearn.org/" target="_blank">Fairlearn</a></td>
 <td>Microsoft Research</td>
 <td>2020</td>
-<td>1, 13</td>
-<td>A Python library that enables evaluation and mitigation of fairness issues in machine learning models.</td>
+<td>1, 3, 13</td>
+<td>A Python library for measuring and reducing unfairness across groups in machine learning models.</td>
 </tr>
 <tr>
-<td><a href="https://faker.readthedocs.io" target="_blank">Faker</a></td>
-<td>Python Community</td>
+<td><a href="https://faker.readthedocs.io/" target="_blank">Faker</a></td>
+<td>Daniele Faraglia (joke2k)</td>
 <td>2012</td>
-<td>13, 2</td>
-<td>A Python library for generating synthetic data, enabling the creation of realistic but anonymized datasets such as health records.</td>
+<td>2</td>
+<td>A Python library that generates realistic fake data, used to build synthetic health records.</td>
 </tr>
 <tr>
-<td><a href="https://cryptography.io/en/latest/fernet/" target="_blank">Fernet</a></td>
+<td><a href="https://cryptography.io/en/latest/fernet/" target="_blank">Fernet (cryptography)</a></td>
 <td>Python Cryptographic Authority</td>
 <td>2013</td>
 <td>2</td>
-<td>A secure encryption package used to encrypt sensitive AI datasets in transit and at rest during the data prep process.</td>
-</tr>
-<tr>
-<td><a href="https://flowiseai.com" target="_blank">Flowise</a></td>
-<td>Hieu Nguyen (a.k.a. @TranHieuDev)</td>
-<td>2023</td>
-<td>9</td>
-<td>A drag-and-drop UI for building LLM apps using LangChain components—ideal for no-code or low-code development of agent workflows and chatbots.</td>
+<td>Symmetric encryption from Python’s cryptography library, used to encrypt sensitive data during data prep.</td>
 </tr>
 <tr>
 <td><a href="https://www.gnu.org/licenses/gpl-3.0.en.html" target="_blank">GNU General Public License (GPL)</a></td>
 <td>Free Software Foundation</td>
 <td>1989</td>
 <td>14</td>
-<td>A widely used copyleft license that ensures freedom to use, modify, and distribute software while requiring the same rights downstream.</td>
+<td>A copyleft license that requires derivative works to be shared under the same terms.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/datasets/lakera/gandalf" target="_blank">Gandalf Dataset</a></td>
+<td><a href="https://huggingface.co/datasets/Lakera/gandalf_ignore_instructions" target="_blank">Gandalf Dataset</a></td>
 <td>Lakera</td>
 <td>2023</td>
+<td>10</td>
+<td>Prompts players wrote to trick the Gandalf game into revealing a password, used to train a prompt injection detector.</td>
+</tr>
+<tr>
+<td><a href="https://www.gradio.app/" target="_blank">Gradio</a></td>
+<td>Abubakar Abid et al. (now part of Hugging Face)</td>
+<td>2019</td>
 <td>12</td>
-<td>A dataset of adversarial prompts used in a prompt injection game, available on Hugging Face to train or test prompt-aware classifiers.</td>
+<td>A library for wrapping a model in a web interface; its client calls the LIAR classifier’s Space.</td>
 </tr>
 <tr>
-<td><a href="https://github.com" target="_blank">GitHub</a></td>
-<td>Chris Wanstrath, PJ Hyett, Tom Preston-Werner</td>
-<td>2008</td>
-<td>11, I</td>
-<td>A platform for hosting and collaborating on open-source code projects, pivotal in the growth of the AI and developer community.</td>
+<td><a href="https://huggingface.co/ibm-granite" target="_blank">Granite</a></td>
+<td>IBM</td>
+<td>2024</td>
+<td>F, 8, 9</td>
+<td>IBM’s family of open-weight language and code models, released under Apache 2.0.</td>
 </tr>
 <tr>
-<td><a href="https://colab.research.google.com" target="_blank">Google Colab</a></td>
-<td>Google</td>
+<td><a href="https://greatexpectations.io/" target="_blank">Great Expectations</a></td>
+<td>Abe Gong and James Campbell (now GX)</td>
 <td>2017</td>
-<td>1, 2, I</td>
-<td>A cloud-hosted Jupyter environment with free GPU access, simplifying AI development without requiring local setup.</td>
+<td>13</td>
+<td>A data validation library that tests datasets against declared expectations, such as ranges and missing values.</td>
 </tr>
 <tr>
-<td><a href="https://www.farama.org/projects/gymnasium/" target="_blank">Gymnasium</a></td>
+<td><a href="https://github.com/guardrails-ai/guardrails" target="_blank">Guardrails AI</a></td>
+<td>Guardrails AI (Shreya Rajpal)</td>
+<td>2023</td>
+<td>10</td>
+<td>A library for validating LLM inputs and outputs against rules, suggested for prompt injection defense.</td>
+</tr>
+<tr>
+<td><a href="https://gymnasium.farama.org/" target="_blank">Gymnasium</a></td>
 <td>Farama Foundation</td>
 <td>2022</td>
 <td>3</td>
-<td>A successor to OpenAI Gym, offering reinforcement learning environments like Lunar Lander, used to demonstrate agent-based learning.</td>
+<td>The maintained successor to OpenAI Gym, with reinforcement learning environments such as Lunar Lander.</td>
 </tr>
 <tr>
 <td><a href="https://huggingface.co/datasets/PatronusAI/HaluBench" target="_blank">HaluBench</a></td>
 <td>Patronus AI</td>
 <td>2024</td>
-<td>11, 12</td>
-<td>A benchmark suite for evaluating hallucination performance in LLMs, forming the basis of the LYNX model.</td>
+<td>10</td>
+<td>A benchmark of questions, contexts, and answers for testing whether a model’s answers are faithful to the context.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/jik876/hifi-gan" target="_blank">HiFi-GAN</a></td>
-<td>Jihan Kim et al.</td>
+<td>Jungil Kong, Jaehyeon Kim, Jaekyoung Bae (Kakao Enterprise)</td>
 <td>2020</td>
 <td>11</td>
-<td>A high-fidelity generative adversarial network vocoder used to convert spectrograms into natural-sounding speech.</td>
+<td>A GAN-based vocoder that turns spectrograms into natural-sounding speech, paired with SpeechT5 for voice cloning.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co" target="_blank">Hugging Face</a></td>
+<td><a href="https://huggingface.co/" target="_blank">Hugging Face</a></td>
 <td>Clément Delangue, Julien Chaumond, Thomas Wolf</td>
 <td>2016</td>
-<td>1, 11, 2, F, I</td>
-<td>A collaborative platform and open-source leader providing transformer models, datasets, and tools for building modern AI applications.</td>
+<td>F, I, 1, 2, 7, 8, 9, 10, 11, 12, 13, 14</td>
+<td>The platform for sharing models, datasets, and demos, and home to open source libraries such as Transformers; also covers huggingface_hub and safetensors.</td>
 </tr>
 <tr>
 <td><a href="https://huggingface.co/spaces" target="_blank">Hugging Face Spaces</a></td>
 <td>Hugging Face</td>
 <td>2021</td>
-<td>11</td>
-<td>A hosted service to deploy ML models with interactive web UIs using Gradio or Streamlit, used to publish the T5 summarizer.</td>
+<td>F, 1, 12</td>
+<td>Hosting for interactive model demos built with Gradio or Streamlit, used to serve the fine-tuned LIAR classifier.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/HumanLayer/humanlayer" target="_blank">HumanLayer</a></td>
-<td>HumanLayer Project</td>
+<td><a href="https://github.com/humanlayer/humanlayer" target="_blank">HumanLayer</a></td>
+<td>HumanLayer</td>
 <td>2024</td>
-<td>12</td>
-<td>A lightweight SDK that wraps AI workflows with human approval checkpoints, ensuring critical actions are gated by review.</td>
+<td>10</td>
+<td>An SDK that pauses sensitive agent actions until a person approves them.</td>
 </tr>
 <tr>
-<td><a href="https://jupyter.org" target="_blank">Jupyter Notebooks</a></td>
-<td>Jupyter.org Community</td>
+<td><a href="https://www.image-net.org/" target="_blank">ImageNet</a></td>
+<td>Fei-Fei Li et al. (Princeton and Stanford)</td>
+<td>2009</td>
+<td>4, 6, 8, 12</td>
+<td>A labeled image collection of over 14 million images that became the standard benchmark for computer vision.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/jax-ml/jax" target="_blank">JAX</a></td>
+<td>Google</td>
+<td>2018</td>
+<td>4</td>
+<td>A numerical computing library with automatic differentiation, one of the three major deep learning frameworks.</td>
+</tr>
+<tr>
+<td><a href="https://jupyter.org/" target="_blank">Jupyter</a></td>
+<td>Project Jupyter (Fernando Pérez, Brian Granger)</td>
 <td>2014</td>
-<td>1</td>
-<td>An interactive coding environment that blends code, documentation, and visualizations, ideal for rapid prototyping in AI.</td>
+<td>1, 6, 8</td>
+<td>The notebook format and environment behind Colab, mixing code, text, and output in one document.</td>
 </tr>
 <tr>
-<td><a href="https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html" target="_blank">K-Means Clustering</a></td>
-<td>MacQueen (1967) / Scikit-learn</td>
-<td>1967 / 2010</td>
-<td>3</td>
-<td>A clustering method applied to superhero features like alignment and PCA Power Score to uncover natural groupings in unlabeled data.</td>
-</tr>
-<tr>
-<td><a href="https://keras.io" target="_blank">Keras</a></td>
+<td><a href="https://keras.io/" target="_blank">Keras</a></td>
 <td>François Chollet</td>
 <td>2015</td>
-<td>4, 6</td>
-<td>A user-friendly neural network API built for rapid experimentation and now the high-level interface of TensorFlow.</td>
+<td>1, 4</td>
+<td>A high-level neural network API that runs on TensorFlow, JAX, or PyTorch.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/datasets/liar" target="_blank">LIAR Dataset</a></td>
+<td><a href="https://huggingface.co/datasets/ucsbnlp/liar" target="_blank">LIAR Dataset</a></td>
 <td>William Yang Wang</td>
 <td>2017</td>
-<td>11</td>
-<td>A dataset of political statements with labeled truth ratings, used to train and benchmark fact-checking models.</td>
+<td>12</td>
+<td>About 12,800 short political statements from PolitiFact, each labeled on a six-point truth scale.</td>
 </tr>
 <tr>
-<td><a href="https://ai.meta.com/llama/" target="_blank">LLaMA 3</a></td>
-<td>Meta AI</td>
-<td>2024</td>
-<td>1</td>
-<td>A state-of-the-art open-source language model designed for reasoning, coding, and content generation, accessible via Hugging Face.</td>
+<td><a href="https://github.com/marcotcr/lime" target="_blank">LIME</a></td>
+<td>Marco Tulio Ribeiro et al. (University of Washington)</td>
+<td>2016</td>
+<td>3, 13</td>
+<td>A library that explains individual predictions by fitting a simple model around each one.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/PatronusAI/lynx" target="_blank">LYNX</a></td>
+<td><a href="https://huggingface.co/PatronusAI/Llama-3-Patronus-Lynx-8B-Instruct" target="_blank">LYNX</a></td>
 <td>Patronus AI</td>
 <td>2024</td>
-<td>12</td>
-<td>A hallucination evaluation model trained on real-world benchmarks like HaluBench, designed to detect factual drift and ungrounded model output.</td>
+<td>10</td>
+<td>A model that checks whether an answer is faithful to its source, used for hallucination detection.</td>
 </tr>
 <tr>
-<td><a href="https://www.langchain.com" target="_blank">LangChain</a></td>
+<td><a href="https://www.langchain.com/" target="_blank">LangChain</a></td>
 <td>Harrison Chase</td>
 <td>2022</td>
-<td>1, 14, 2, 9</td>
-<td>An open-source framework for building LLM-based applications with support for chaining models, prompts, and tools.</td>
+<td>1, 2, 9, 10, 14</td>
+<td>A framework for building LLM applications by chaining prompts, models, and tools.</td>
 </tr>
 <tr>
-<td><a href="https://librosa.org" target="_blank">Librosa</a></td>
+<td><a href="https://github.com/langchain-ai/langgraph" target="_blank">LangGraph</a></td>
+<td>LangChain Inc.</td>
+<td>2024</td>
+<td>9</td>
+<td>A LangChain library for building agents as graphs of steps with state, named as an alternative to CrewAI.</td>
+</tr>
+<tr>
+<td><a href="https://www.langflow.org/" target="_blank">Langflow</a></td>
+<td>Logspace (now DataStax, part of IBM)</td>
+<td>2023</td>
+<td>9</td>
+<td>A visual, drag-and-drop builder for agent and RAG workflows that can export them as Python apps.</td>
+</tr>
+<tr>
+<td><a href="https://librosa.org/" target="_blank">Librosa</a></td>
 <td>Brian McFee</td>
 <td>2015</td>
-<td>11, 6</td>
-<td>A Python library for analyzing and extracting features from audio signals, widely used in music information retrieval and voice analysis workflows.</td>
+<td>11</td>
+<td>A Python library for audio analysis, used to extract features such as MFCCs from voice recordings.</td>
+</tr>
+<tr>
+<td><a href="https://www.llama.com/" target="_blank">Llama</a></td>
+<td>Meta AI</td>
+<td>2023</td>
+<td>1, 8, 9, 12</td>
+<td>Meta’s family of open-weight language models, available through Hugging Face.</td>
 </tr>
 <tr>
 <td><a href="https://opensource.org/licenses/MIT" target="_blank">MIT License</a></td>
 <td>Massachusetts Institute of Technology</td>
 <td>1988</td>
-<td>14</td>
-<td>A permissive open-source license that allows reuse, distribution, and modification with minimal restrictions‚Äîwidely used in AI tooling.</td>
+<td>9, 14</td>
+<td>A short permissive license that allows reuse and modification with few conditions.</td>
 </tr>
 <tr>
-<td><a href="https://mlflow.org" target="_blank">MLflow</a></td>
+<td><a href="https://mlflow.org/" target="_blank">MLflow</a></td>
 <td>Databricks</td>
 <td>2018</td>
-<td>13</td>
-<td>An open-source platform for managing the ML lifecycle, including experimentation, reproducibility, and deployment across governance workflows.</td>
+<td>12, 13</td>
+<td>A platform for tracking experiments, packaging models, and recording the runs behind them.</td>
 </tr>
 <tr>
-<td><a href="http://yann.lecun.com/exdb/mnist/" target="_blank">MNIST</a></td>
+<td><a href="https://yann.lecun.com/exdb/mnist/" target="_blank">MNIST</a></td>
 <td>Yann LeCun et al.</td>
 <td>1998</td>
-<td>4</td>
-<td>A benchmark dataset of 70,000 handwritten digits widely used to evaluate image classification and pattern recognition models.</td>
+<td>4, 5, 6</td>
+<td>70,000 images of handwritten digits, the classic first dataset for neural networks; EMNIST extends it to letters.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/lm-sys/FastChat" target="_blank">MT-Bench</a></td>
-<td>LMSYS, UC Berkeley & Carnegie Mellon</td>
+<td>LMSYS (UC Berkeley, UC San Diego, CMU)</td>
 <td>2023</td>
 <td>12</td>
-<td>A multi-turn benchmark for evaluating LLMs in chatbot settings, comparing contextual coherence, instruction following, and conversational quality across tasks.</td>
+<td>A multi-turn benchmark where a strong model judges chatbot answers; its code is in LMSYS’s FastChat.</td>
 </tr>
 <tr>
-<td><a href="https://matplotlib.org" target="_blank">Matplotlib</a></td>
+<td><a href="https://matplotlib.org/" target="_blank">Matplotlib</a></td>
 <td>John Hunter</td>
 <td>2003</td>
-<td>1, 3</td>
-<td>A powerful data visualization library used extensively for plotting and exploring AI datasets.</td>
+<td>1, 3, 6, 8, 13</td>
+<td>The standard Python plotting library, used for the book’s charts.</td>
 </tr>
 <tr>
-<td><a href="https://milvus.io" target="_blank">Milvus</a></td>
+<td><a href="https://mermaid.js.org/" target="_blank">Mermaid</a></td>
+<td>Knut Sveidqvist</td>
+<td>2014</td>
+<td>2</td>
+<td>A text format for diagrams; the book’s byo_diagram tool writes Mermaid and renders it.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/microsoft/agent-framework" target="_blank">Microsoft Agent Framework</a></td>
+<td>Microsoft</td>
+<td>2025</td>
+<td>9</td>
+<td>Microsoft’s open source framework for single and multi-agent apps, the successor to AutoGen and Semantic Kernel.</td>
+</tr>
+<tr>
+<td><a href="https://milvus.io/" target="_blank">Milvus</a></td>
 <td>Zilliz</td>
 <td>2019</td>
 <td>2</td>
-<td>A scalable, cloud-native vector database supporting distributed retrieval, positioned as an integration-ready option for hybrid data platforms.</td>
+<td>A scalable vector database built for distributed, real-time similarity search.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2" target="_blank">Mistral</a></td>
+<td><a href="https://huggingface.co/mistralai" target="_blank">Mistral</a></td>
 <td>Mistral AI</td>
-<td>2024</td>
-<td>12, 2, 9</td>
-<td>An open-source LLM hosted on Hugging Face, used via LangChain to generate synthetic plot elements and infer missing data.</td>
+<td>2023</td>
+<td>8, 9</td>
+<td>Mistral AI’s open-weight LLMs, including the Mixtral mixture-of-experts models.</td>
 </tr>
 <tr>
 <td><a href="https://huggingface.co/docs/hub/model-cards" target="_blank">Model Cards</a></td>
-<td>Hugging Face (inspired by Google AI)</td>
+<td>Margaret Mitchell et al. (Google); Hugging Face format</td>
 <td>2019</td>
-<td>12, 13, F</td>
-<td>Documentation standards that promote transparency by summarizing the intended use, evaluation, and limitations of AI models.</td>
+<td>F, I, 1, 4, 10, 12, 13, 14</td>
+<td>Short documents that state a model’s intended use, evaluation, and limits; the book writes one for the LIAR model.</td>
 </tr>
 <tr>
-<td><a href="https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html" target="_blank">Multinomial Naive Bayes (MNB)</a></td>
-<td>Scikit-learn</td>
-<td>2010</td>
-<td>3</td>
-<td>A probabilistic classifier especially effective on TF-IDF-transformed data, used here to predict gender from structured text.</td>
+<td><a href="https://modelcontextprotocol.io/" target="_blank">Model Context Protocol (MCP)</a></td>
+<td>Anthropic</td>
+<td>2024</td>
+<td>9</td>
+<td>An open standard for connecting AI applications to tools and data with defined, auditable access.</td>
 </tr>
 <tr>
-<td><a href="https://numpy.org" target="_blank">NumPy</a></td>
-<td>Travis Oliphant</td>
-<td>2005</td>
-<td>1</td>
-<td>A foundational library for numerical computing in Python, enabling fast array operations essential for machine learning.</td>
-</tr>
-<tr>
-<td><a href="https://onnx.ai" target="_blank">ONNX</a></td>
-<td>Microsoft & Facebook</td>
-<td>2017</td>
-<td>4</td>
-<td>An open standard for model exchange, enabling interoperability between deep learning frameworks like PyTorch and TensorFlow.</td>
-</tr>
-<tr>
-<td><a href="https://paperswithcode.com/dataset/liar" target="_blank">OSAI-Extended LIAR Dataset</a></td>
-<td>Authors of Open Source AI (extended)</td>
-<td>2025</td>
-<td>11</td>
-<td>An extended dataset mirroring LIAR, generated from the book‚Äôs own statements to benchmark truth classification in new domains.</td>
-</tr>
-<tr>
-<td><a href="https://www.opencre.org/" target="_blank">OpenCRE</a></td>
-<td>OpenCRE Contributors</td>
+<td><a href="https://huggingface.co/ali-vilab/text-to-video-ms-1.7b" target="_blank">ModelScope Text-to-Video</a></td>
+<td>Alibaba DAMO Academy</td>
 <td>2023</td>
-<td>12</td>
-<td>A toolset for managing and inspecting AI supply chain metadata, promoting transparency via AI Bills of Materials (BOMs).</td>
+<td>8</td>
+<td>An open text-to-video diffusion model, run through Diffusers to make short clips.</td>
 </tr>
 <tr>
-<td><a href="https://opencv.org" target="_blank">OpenCV</a></td>
+<td><a href="https://numpy.org/" target="_blank">NumPy</a></td>
+<td>Travis Oliphant</td>
+<td>2006</td>
+<td>1, 2, 3, 6, 11, 13</td>
+<td>The core library for arrays and numerical computing in Python.</td>
+</tr>
+<tr>
+<td><a href="https://opacus.ai/" target="_blank">Opacus</a></td>
+<td>Meta AI</td>
+<td>2020</td>
+<td>13</td>
+<td>A library for training PyTorch models with differential privacy.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/openai/openai-agents-python" target="_blank">OpenAI Agents SDK</a></td>
+<td>OpenAI</td>
+<td>2025</td>
+<td>9</td>
+<td>A lightweight Python framework for agents that use tools, hand off tasks to each other, and enforce guardrails.</td>
+</tr>
+<tr>
+<td><a href="https://opencv.org/" target="_blank">OpenCV</a></td>
 <td>Intel Research</td>
 <td>1999</td>
-<td>11, 6</td>
-<td>An open-source library for real-time computer vision and video analysis, used here for scene detection and frame-by-frame processing.</td>
+<td>6, 11</td>
+<td>A computer vision library for image and video processing, used for frames, faces, and scene work.</td>
 </tr>
 <tr>
-<td><a href="https://pandas.pydata.org" target="_blank">Pandas</a></td>
-<td>Wes McKinney</td>
-<td>2008</td>
-<td>1, 2, 3, 9</td>
-<td>A library for data manipulation using DataFrames, widely adopted for cleaning and analyzing structured data.</td>
+<td><a href="https://scorecard.dev/" target="_blank">OpenSSF Scorecard</a></td>
+<td>Open Source Security Foundation</td>
+<td>2020</td>
+<td>10</td>
+<td>A tool that rates the security practices of open source projects you depend on.</td>
 </tr>
 <tr>
-<td><a href="https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html" target="_blank">Principal Component Analysis (PCA)</a></td>
-<td>Karl Pearson (1901) / Scikit-learn</td>
-<td>1901 / 2010</td>
-<td>3</td>
-<td>A technique for dimensionality reduction, used to condense 160+ power attributes into a single PCA Power Score per superhero.</td>
+<td><a href="https://github.com/myshell-ai/OpenVoice" target="_blank">OpenVoice</a></td>
+<td>MyShell and MIT (Qin et al.)</td>
+<td>2023</td>
+<td>11</td>
+<td>An open voice cloning model that copies a voice from a short sample.</td>
 </tr>
 <tr>
-<td><a href="https://pytorch.org" target="_blank">PyTorch</a></td>
-<td>Facebook AI Research</td>
-<td>2016</td>
+<td><a href="https://optuna.org/" target="_blank">Optuna</a></td>
+<td>Preferred Networks</td>
+<td>2018</td>
+<td>4</td>
+<td>A hyperparameter search library, used to tune learning rate and batch size.</td>
+</tr>
+<tr>
+<td><a href="https://python-pillow.org/" target="_blank">Pillow</a></td>
+<td>Alex Clark and contributors (fork of PIL)</td>
+<td>2010</td>
 <td>4, 6</td>
-<td>A widely adopted deep learning library with dynamic computation graphs, ideal for research, prototyping, and scalable deployment across applications.</td>
+<td>The Python imaging library, used to load and convert images.</td>
 </tr>
 <tr>
-<td><a href="https://www.python.org" target="_blank">Python</a></td>
+<td><a href="https://pymupdf.readthedocs.io/" target="_blank">PyMuPDF</a></td>
+<td>Artifex (started by Jorj X. McKie and Ruikai Liu)</td>
+<td>2012</td>
+<td>7</td>
+<td>A fast PDF reader, used to pull text from PDFs for question answering.</td>
+</tr>
+<tr>
+<td><a href="https://www.scenedetect.com/" target="_blank">PySceneDetect</a></td>
+<td>Brandon Castellano</td>
+<td>2014</td>
+<td>11</td>
+<td>A tool that finds scene cuts in video, used to split clips for analysis.</td>
+</tr>
+<tr>
+<td><a href="https://pytorch.org/" target="_blank">PyTorch</a></td>
+<td>Meta AI (Facebook AI Research)</td>
+<td>2016</td>
+<td>I, 1, 4, 5, 6, 7, 8, 11, 12, 13</td>
+<td>The deep learning framework behind most of the book’s neural network, speech, vision, and fine-tuning code.</td>
+</tr>
+<tr>
+<td><a href="https://lightning.ai/" target="_blank">PyTorch Lightning</a></td>
+<td>William Falcon (Lightning AI)</td>
+<td>2019</td>
+<td>3</td>
+<td>A wrapper that organizes PyTorch training loops, named as a starting point for reinforcement learning work.</td>
+</tr>
+<tr>
+<td><a href="https://www.python.org/" target="_blank">Python</a></td>
 <td>Guido van Rossum</td>
 <td>1991</td>
-<td>1</td>
-<td>A versatile open-source programming language that has become the de facto standard for AI development due to its simplicity and vast ecosystem.</td>
+<td>I, 1, 2, 3, 4, 9, 11, 12</td>
+<td>The programming language used throughout the book and across most AI tools.</td>
 </tr>
 <tr>
-<td><a href="https://scikit-learn.org/stable/modules/ensemble.html#forest" target="_blank">Random Forest</a></td>
-<td>Tin Kam Ho (origin) / Scikit-learn</td>
-<td>1995 / 2010</td>
-<td>3</td>
-<td>An ensemble learning method included in a SHAP-based model explanation section, providing robust predictions and explainability.</td>
+<td><a href="https://huggingface.co/Qwen" target="_blank">Qwen</a></td>
+<td>Alibaba Cloud</td>
+<td>2023</td>
+<td>2</td>
+<td>Alibaba’s family of open-weight LLMs, one of the router options for the data prep examples.</td>
 </tr>
 <tr>
-<td><a href="https://relevance.ai" target="_blank">Relevance AI</a></td>
-<td>Relevance AI Team (Sydney, Australia)</td>
-<td>2020</td>
-<td>9</td>
-<td>An open-source platform for vector search and AI workflows, offering tools for embedding, clustering, and deploying AI-powered decision systems.</td>
-</tr>
-<tr>
-<td><a href="https://www.microsoft.com/en-us/research/project/responsible-ai-dashboard/" target="_blank">Responsible AI</a></td>
-<td>Microsoft Research</td>
-<td>2022</td>
-<td>13</td>
-<td>A suite of tools for understanding, diagnosing, and mitigating fairness and interpretability issues in machine learning models.</td>
+<td><a href="https://www.ray.io/" target="_blank">Ray</a></td>
+<td>UC Berkeley RISELab (now Anyscale)</td>
+<td>2017</td>
+<td>4, 14</td>
+<td>A framework for distributed Python; its Ray Tune library automates hyperparameter search.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/shap/shap" target="_blank">SHAP</a></td>
-<td>Scott Lundberg (Microsoft)</td>
+<td>Scott Lundberg (University of Washington)</td>
 <td>2017</td>
-<td>3</td>
-<td>An open-source tool for explaining individual model predictions, used to visualize feature importance in random forest classifiers.</td>
+<td>1, 3, 13</td>
+<td>A library that explains a model’s predictions by each feature’s contribution, used to probe bias.</td>
 </tr>
 <tr>
-<td><a href="https://pypi.org/project/scenedetect" target="_blank">SceneDetect</a></td>
-<td>Breakthrough AI</td>
-<td>2018</td>
-<td>11</td>
-<td>An open-source tool for automatic scene boundary detection in video, used in conjunction with OpenCV for video segmentation.</td>
+<td><a href="https://rajpurkar.github.io/SQuAD-explorer/" target="_blank">SQuAD</a></td>
+<td>Stanford (Rajpurkar et al.)</td>
+<td>2016</td>
+<td>7</td>
+<td>A question answering dataset built from Wikipedia, the training data behind the QA model.</td>
 </tr>
 <tr>
-<td><a href="https://scikit-learn.org" target="_blank">Scikit-learn</a></td>
-<td>David Cournapeau</td>
-<td>2007</td>
-<td>1, 3</td>
-<td>A machine learning library that provides accessible tools for classification, regression, clustering, and more.</td>
+<td><a href="https://nlp.stanford.edu/sentiment/" target="_blank">SST-2 (Stanford Sentiment Treebank)</a></td>
+<td>Stanford (Socher et al.)</td>
+<td>2013</td>
+<td>7</td>
+<td>Movie review sentences labeled positive or negative, the data behind the default sentiment model.</td>
 </tr>
 <tr>
-<td><a href="https://speechbrain.readthedocs.io" target="_blank">SpeechBrain</a></td>
+<td><a href="https://scipy.org/" target="_blank">SciPy</a></td>
+<td>Travis Oliphant, Eric Jones, Pearu Peterson</td>
+<td>2001</td>
+<td>3, 11</td>
+<td>Scientific computing routines for Python, including the signal and statistics tools under the audio work.</td>
+</tr>
+<tr>
+<td><a href="https://seaborn.pydata.org/" target="_blank">Seaborn</a></td>
+<td>Michael Waskom</td>
+<td>2012</td>
+<td>8</td>
+<td>A statistical plotting library built on Matplotlib; its flights dataset feeds a forecasting example.</td>
+</tr>
+<tr>
+<td><a href="https://semgrep.dev/" target="_blank">Semgrep</a></td>
+<td>Semgrep, Inc. (formerly r2c)</td>
+<td>2020</td>
+<td>10</td>
+<td>A pattern-based static analyzer for finding bugs and security issues in code.</td>
+</tr>
+<tr>
+<td><a href="https://sbert.net/" target="_blank">Sentence Transformers</a></td>
+<td>UKP Lab, TU Darmstadt (Nils Reimers)</td>
+<td>2019</td>
+<td>5</td>
+<td>A library of models that turn sentences into embeddings for similarity search.</td>
+</tr>
+<tr>
+<td><a href="https://www.sonarsource.com/products/sonarlint/" target="_blank">SonarLint (SonarQube for IDE)</a></td>
+<td>SonarSource</td>
+<td>2015</td>
+<td>10</td>
+<td>An editor plugin that flags bugs and security issues as you code.</td>
+</tr>
+<tr>
+<td><a href="https://speechbrain.github.io/" target="_blank">SpeechBrain</a></td>
 <td>SpeechBrain Team</td>
 <td>2021</td>
 <td>11</td>
-<td>A PyTorch-based toolkit for speech processing, used to extract speaker embeddings in the voice cloning workflow.</td>
+<td>A PyTorch toolkit for speech, used to extract speaker embeddings for voice cloning.</td>
 </tr>
 <tr>
 <td><a href="https://huggingface.co/microsoft/speecht5_tts" target="_blank">SpeechT5</a></td>
-<td>Microsoft Research Asia</td>
+<td>Microsoft</td>
 <td>2022</td>
-<td>11, 6</td>
-<td>A transformer-based encoder-decoder model for spoken language tasks including TTS, ASR, and voice conversion.</td>
+<td>11, 12</td>
+<td>A T5-style model for speech tasks, used for text-to-speech in the voice cloning example.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/CompVis/stable-diffusion" target="_blank">Stable Diffusion</a></td>
-<td>Stability AI</td>
+<td><a href="https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5" target="_blank">Stable Diffusion</a></td>
+<td>CompVis, Runway, and Stability AI</td>
 <td>2022</td>
-<td>1</td>
-<td>A text-to-image generation model that produces visual content from prompts using transformer and diffusion techniques.</td>
+<td>I, 1, 8</td>
+<td>An open text-to-image model; version 1.5 makes many of the book’s images.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/DLR-RM/stable-baselines3" target="_blank">Stable-Baselines3</a></td>
+<td>DLR-RM (Raffin et al.)</td>
+<td>2020</td>
+<td>3</td>
+<td>Reliable implementations of reinforcement learning algorithms in PyTorch.</td>
 </tr>
 <tr>
 <td><a href="https://huggingface.co/datasets/FronkonGames/steam-games-dataset" target="_blank">Steam Games Dataset</a></td>
 <td>Fronkon Games</td>
 <td>2023</td>
 <td>9</td>
-<td>A dataset of over 85,000 titles from Steam, used to inform AI-driven game design through structured prompt-based reasoning.</td>
+<td>Metadata for tens of thousands of Steam games, used for the agents’ game design examples.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/NVlabs/stylegan3" target="_blank">StyleGAN</a></td>
+<td>NVIDIA (Karras et al.)</td>
+<td>2019</td>
+<td>8</td>
+<td>NVIDIA’s GAN family for high-resolution, realistic images such as faces.</td>
 </tr>
 <tr>
 <td><a href="https://kaggle.com/datasets/claudiodavi/superhero-set" target="_blank">Superheroes Dataset</a></td>
 <td>Claudio Davi</td>
 <td>2016</td>
-<td>1</td>
-<td>A dataset scraped from SuperHeroDB containing character traits and powers, forming the backbone of the data prep examples in this chapter.</td>
+<td>2, 3</td>
+<td>Traits and powers of hundreds of characters from SuperHeroDB, the running dataset for data prep and classical ML.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/t5-small" target="_blank">T5</a></td>
+<td><a href="https://huggingface.co/google-t5/t5-small" target="_blank">T5</a></td>
 <td>Google Research</td>
-<td>2020</td>
-<td>11</td>
-<td>A versatile transformer model that reframes all NLP tasks as text generation, used for summarization in this chapter.</td>
+<td>2019</td>
+<td>8, 12</td>
+<td>A transformer that treats every task as text-to-text, fine-tuned here to label statements by factuality.</td>
 </tr>
 <tr>
-<td><a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html" target="_blank">TF-IDF (Scikit-learn)</a></td>
-<td>Scikit-learn team</td>
-<td>2010</td>
-<td>3</td>
-<td>A text vectorization technique for transforming superhero descriptions into features used in Naive Bayes models for gender prediction.</td>
-</tr>
-<tr>
-<td><a href="https://www.tensorflow.org" target="_blank">TensorFlow</a></td>
-<td>Google Brain (Jeff Dean et al.)</td>
+<td><a href="https://www.tensorflow.org/" target="_blank">TensorFlow</a></td>
+<td>Google Brain</td>
 <td>2015</td>
-<td>4, 6</td>
-<td>An open-source framework for building and deploying large-scale machine learning models across servers, mobile devices, and edge environments.</td>
+<td>I, 1, 4, 6, 14</td>
+<td>Google’s framework for building and deploying machine learning models.</td>
 </tr>
 <tr>
-<td><a href="https://www.tensorflow.org/lite" target="_blank">TensorFlow Lite</a></td>
-<td>TensorFlow Team</td>
-<td>2017</td>
-<td>4</td>
-<td>A lightweight framework for running TensorFlow models on mobile, embedded, and IoT devices with optimized performance.</td>
-</tr>
-<tr>
-<td><a href="https://www.tensorflow.org/js" target="_blank">TensorFlow.js</a></td>
-<td>TensorFlow Team</td>
-<td>2018</td>
-<td>4</td>
-<td>A JavaScript library that runs machine learning models directly in the browser, enabling in-browser inference and training.</td>
-</tr>
-<tr>
-<td><a href="https://pytorch.org/serve" target="_blank">TorchServe</a></td>
-<td>PyTorch Team</td>
-<td>2020</td>
-<td>4</td>
-<td>A model serving tool for PyTorch, supporting REST APIs, metrics, and multi-model management for production deployment.</td>
-</tr>
-<tr>
-<td><a href="https://huggingface.co/docs/transformers/index" target="_blank">Transformers Library</a></td>
+<td><a href="https://huggingface.co/docs/transformers" target="_blank">Transformers (Hugging Face)</a></td>
 <td>Hugging Face</td>
 <td>2019</td>
-<td>1, 12, 6, F</td>
-<td>An open-source Python library that simplifies access to pre-trained transformer models for text, vision, and speech applications.</td>
+<td>F, 1, 7, 8, 10, 11, 12</td>
+<td>The library for loading and running pretrained models for text, vision, and speech, often in one pipeline() call.</td>
 </tr>
 <tr>
-<td><a href="https://weaviate.io" target="_blank">Weaviate</a></td>
-<td>SeMI Technologies</td>
-<td>2019</td>
-<td>2</td>
-<td>A graph-aware vector search engine with native support for semantic search, suitable for both text and image embeddings.</td>
+<td><a href="https://github.com/sylinrl/TruthfulQA" target="_blank">TruthfulQA</a></td>
+<td>Stephanie Lin, Jacob Hilton, Owain Evans</td>
+<td>2021</td>
+<td>12</td>
+<td>A benchmark of questions that tempt models to repeat common misconceptions.</td>
 </tr>
 <tr>
-<td><a href="https://pair-code.github.io/what-if-tool/" target="_blank">What-If Tool</a></td>
-<td>Google PAIR</td>
-<td>2018</td>
-<td>13</td>
-<td>An interactive visual interface for exploring counterfactuals and fairness in ML models without writing code.</td>
+<td><a href="https://docs.ultralytics.com/" target="_blank">Ultralytics YOLO</a></td>
+<td>Ultralytics</td>
+<td>2023</td>
+<td>6, 11</td>
+<td>Real-time object detection models, used to find and label people and objects in video frames.</td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/openai/whisper-small" target="_blank">Whisper</a></td>
+<td><a href="https://github.com/openai/whisper" target="_blank">Whisper</a></td>
 <td>OpenAI</td>
 <td>2022</td>
 <td>11</td>
-<td>An open-source speech-to-text model capable of multilingual transcription and translation, used here to transcribe podcast audio.</td>
+<td>An open speech recognition model that transcribes and translates audio in many languages.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/ultralytics/yolov5" target="_blank">YOLOv5</a></td>
-<td>Ultralytics</td>
-<td>2020</td>
-<td>11, 6</td>
-<td>A real-time object detection model known for its speed and accuracy, applied here for video annotation of people, animals, and objects.</td>
+<td><a href="https://huggingface.co/openai/gpt-oss-20b" target="_blank">gpt-oss</a></td>
+<td>OpenAI</td>
+<td>2025</td>
+<td>1, 2, 9</td>
+<td>OpenAI’s open-weight reasoning models, the book’s default open model, reached through Hugging Face’s router.</td>
 </tr>
 <tr>
-<td><a href="https://spacy.io" target="_blank">spaCy</a></td>
+<td><a href="https://imageio.readthedocs.io/" target="_blank">imageio</a></td>
+<td>Almar Klein and contributors</td>
+<td>2014</td>
+<td>8</td>
+<td>A library for reading and writing images and video; its FFmpeg plugin saves generated frames as MP4.</td>
+</tr>
+<tr>
+<td><a href="https://imbalanced-learn.org/" target="_blank">imbalanced-learn (SMOTE)</a></td>
+<td>Guillaume Lemaître et al.</td>
+<td>2016</td>
+<td>3</td>
+<td>A scikit-learn companion for imbalanced data, including SMOTE oversampling.</td>
+</tr>
+<tr>
+<td><a href="https://pandas.pydata.org/" target="_blank">pandas</a></td>
+<td>Wes McKinney</td>
+<td>2008</td>
+<td>1, 2, 3, 6, 9, 13</td>
+<td>The DataFrame library for loading, cleaning, and analyzing tabular data.</td>
+</tr>
+<tr>
+<td><a href="https://scikit-learn.org/" target="_blank">scikit-learn</a></td>
+<td>David Cournapeau</td>
+<td>2007</td>
+<td>I, 1, 2, 3, 13, 14</td>
+<td>The classical machine learning library behind the regression, Naive Bayes, random forest, k-means, and PCA examples.</td>
+</tr>
+<tr>
+<td><a href="https://spacy.io/" target="_blank">spaCy</a></td>
 <td>Explosion AI</td>
 <td>2015</td>
 <td>2</td>
-<td>An NLP library for tokenization and entity recognition, used here to pseudonymize personal data in AI-generated superhero plots.</td>
+<td>An NLP library for tokenizing text and recognizing entities, used to pseudonymize personal data.</td>
+</tr>
+<tr>
+<td><a href="https://pytorch.org/vision/" target="_blank">torchvision</a></td>
+<td>PyTorch team (Meta AI)</td>
+<td>2016</td>
+<td>4, 6</td>
+<td>PyTorch’s companion library of vision datasets, transforms, and pretrained models.</td>
 </tr>
 </tbody></table></body></html>
