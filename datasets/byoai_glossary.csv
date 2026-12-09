@@ -1,0 +1,106 @@
+﻿Name,URL,Creator,Year,Chapters,Category,In Code,Description
+Accelerate,https://github.com/huggingface/accelerate,Hugging Face,2021,"8, 12",300,Yes,"A lightweight wrapper that runs the same PyTorch training code on one GPU, many GPUs, or mixed precision."
+Apache License 2.0,https://www.apache.org/licenses/LICENSE-2.0,Apache Software Foundation,2004,14,610,,A permissive license that allows commercial use and adds an explicit grant of patent rights from contributors.
+Bandit,https://github.com/PyCQA/bandit,PyCQA (started in the OpenStack Security Project),2015,10,600,,"A static analyzer that scans Python code, including AI-generated code, for common security issues."
+BERT,https://github.com/google-research/bert,Google AI Language (Devlin et al.),2018,"7, 8, 12",320,,"An encoder-only transformer pretrained to understand text, compared with T5 for the LIAR classifier."
+BLEU,https://aclanthology.org/P02-1040/,Kishore Papineni et al. (IBM Research),2002,12,520,,A machine translation metric that scores output by its n-gram overlap with human references.
+BYOAI_LIAR Dataset,https://raw.githubusercontent.com/buildyourownai/code/main/datasets/byoai_liar.csv,José de Jesús and Jerry Cuomo,2025,12,220,,"Our variation of LIAR: about 5,000 statements generated from this book’s chapters, each with one of the six LIAR truth labels."
+ChromaDB,https://www.trychroma.com/,Chroma,2022,2,500,,"A developer-friendly vector database for storing and retrieving embeddings, presented as a RAG option."
+Cleanlab,https://github.com/cleanlab/cleanlab,Curtis Northcutt et al. (MIT; now Cleanlab Inc.),2019,10,210,,"A library that finds mislabeled and outlier examples in training data, suggested for catching data poisoning."
+CLIP / OpenCLIP,https://github.com/mlfoundations/open_clip,OpenAI (CLIP); LAION and collaborators (OpenCLIP),2021,8,320,,Models that map images and text into one embedding space; OpenCLIP is the open reimplementation.
+COCO Dataset,https://cocodataset.org/,Microsoft (Lin et al.),2014,6,220,,"A large image dataset with 80 object categories, used to train the YOLO models."
+Cogment,https://cogment.ai/,AI Redefined,2021,10,420,,"A framework for training and running systems where humans and AI agents act together, suggested for human-in-the-loop work."
+Creative Commons Licenses,https://creativecommons.org/licenses/,Creative Commons,2002,"2, 14",610,,"A family of licenses for content such as datasets and documentation, from CC0 (no restrictions) to CC BY-NC (no commercial use)."
+CrewAI,https://docs.crewai.com/,João Moura,2023,"F, 1, 9, 10, 14",400,Yes,"A multi-agent framework where AI agents work as a crew with roles, goals, and tasks; it built the book’s glossary."
+CycloneDX,https://cyclonedx.org/,OWASP Foundation,2017,10,610,,"A bill-of-materials standard that can record the models, data, and libraries an AI system depends on."
+Datasets (Hugging Face),https://huggingface.co/docs/datasets,Hugging Face,2020,"7, 9, 10",220,Yes,"A library for loading, streaming, and processing datasets from the Hugging Face Hub with a few lines of code."
+DeepLabV3,https://pytorch.org/vision/stable/models/deeplabv3.html,Google Research (Chen et al.),2017,6,320,Yes,"A CNN for semantic segmentation that labels every pixel of an image, used through torchvision."
+DeepSafe,https://github.com/zerosumAI/deepsafe,DeepSafe Team,2021,11,600,,An open source deepfake detection platform that runs plug-in detector models against media.
+DeepSeek,https://huggingface.co/deepseek-ai,DeepSeek,2023,"2, 12",320,,"A family of open-weight LLMs, including the R1 reasoning model, available through Hugging Face."
+Deepstar,https://github.com/zerofox-oss/deepstar,ZeroFox,2019,11,600,,A toolkit for building and testing deepfake video detectors.
+Diffusers,https://github.com/huggingface/diffusers,Hugging Face,2022,8,300,Yes,"A library of pretrained diffusion pipelines for generating images and video, used for the text-to-image and text-to-video examples."
+DistilBERT,https://huggingface.co/distilbert/distilbert-base-uncased,Hugging Face (Sanh et al.),2019,"7, 10",320,,"A smaller, faster version of BERT, fine-tuned to spot prompt injection and used for sentiment analysis."
+Fairlearn,https://fairlearn.org/,Microsoft Research,2020,"1, 3, 13",620,,A Python library for measuring and reducing unfairness across groups in machine learning models.
+FAISS,https://github.com/facebookresearch/faiss,Meta AI,2017,2,500,,"A library for fast similarity search over embeddings, used as the in-memory vector store for the book’s RAG example."
+Faker,https://faker.readthedocs.io/,Daniele Faraglia (joke2k),2012,2,220,Yes,"A Python library that generates realistic fake data, used to build synthetic health records."
+Fernet (cryptography),https://cryptography.io/en/latest/fernet/,Python Cryptographic Authority,2013,2,600,Yes,"Symmetric encryption from Python’s cryptography library, used to encrypt sensitive data during data prep."
+FLAN-T5,https://huggingface.co/google/flan-t5-large,Google Research,2022,8,320,Yes,"An instruction-tuned version of T5 that follows prompts such as “summarize,” used for summarization."
+Gandalf Dataset,https://huggingface.co/datasets/Lakera/gandalf_ignore_instructions,Lakera,2023,10,600,Yes,"Prompts players wrote to trick the Gandalf game into revealing a password, used to train a prompt injection detector."
+GNU General Public License (GPL),https://www.gnu.org/licenses/gpl-3.0.en.html,Free Software Foundation,1989,14,610,,A copyleft license that requires derivative works to be shared under the same terms.
+gpt-oss,https://huggingface.co/openai/gpt-oss-20b,OpenAI,2025,"1, 2, 9",320,Yes,"OpenAI’s open-weight reasoning models, the book’s default open model, reached through Hugging Face’s router."
+Gradio,https://www.gradio.app/,Abubakar Abid et al. (now part of Hugging Face),2019,12,410,,A library for wrapping a model in a web interface; its client calls the LIAR classifier’s Space.
+Granite,https://huggingface.co/ibm-granite,IBM,2024,"F, 8, 9",320,,"IBM’s family of open-weight language and code models, released under Apache 2.0."
+Great Expectations,https://greatexpectations.io/,Abe Gong and James Campbell (now GX),2017,13,200,Yes,"A data validation library that tests datasets against declared expectations, such as ranges and missing values."
+Guardrails AI,https://github.com/guardrails-ai/guardrails,Guardrails AI (Shreya Rajpal),2023,10,600,,"A library for validating LLM inputs and outputs against rules, suggested for prompt injection defense."
+Gymnasium,https://gymnasium.farama.org/,Farama Foundation,2022,3,300,,"The maintained successor to OpenAI Gym, with reinforcement learning environments such as Lunar Lander."
+HaluBench,https://huggingface.co/datasets/PatronusAI/HaluBench,Patronus AI,2024,10,520,,"A benchmark of questions, contexts, and answers for testing whether a model’s answers are faithful to the context."
+HiFi-GAN,https://github.com/jik876/hifi-gan,"Jungil Kong, Jaehyeon Kim, Jaekyoung Bae (Kakao Enterprise)",2020,11,320,Yes,"A GAN-based vocoder that turns spectrograms into natural-sounding speech, paired with SpeechT5 for voice cloning."
+Hugging Face,https://huggingface.co/,"Clément Delangue, Julien Chaumond, Thomas Wolf",2016,"F, I, 1, 2, 7, 8, 9, 10, 11, 12, 13, 14",110,Yes,"The platform for sharing models, datasets, and demos, and home to open source libraries such as Transformers; also covers huggingface_hub and safetensors."
+Hugging Face Spaces,https://huggingface.co/spaces,Hugging Face,2021,"F, 1, 12",410,,"Hosting for interactive model demos built with Gradio or Streamlit, used to serve the fine-tuned LIAR classifier."
+HumanLayer,https://github.com/humanlayer/humanlayer,HumanLayer,2024,10,420,Yes,An SDK that pauses sensitive agent actions until a person approves them.
+imageio,https://imageio.readthedocs.io/,Almar Klein and contributors,2014,8,210,Yes,A library for reading and writing images and video; its FFmpeg plugin saves generated frames as MP4.
+ImageNet,https://www.image-net.org/,Fei-Fei Li et al. (Princeton and Stanford),2009,"4, 6, 8, 12",520,,A labeled image collection of over 14 million images that became the standard benchmark for computer vision.
+imbalanced-learn (SMOTE),https://imbalanced-learn.org/,Guillaume Lemaître et al.,2016,3,310,,"A scikit-learn companion for imbalanced data, including SMOTE oversampling."
+JAX,https://github.com/jax-ml/jax,Google,2018,4,300,,"A numerical computing library with automatic differentiation, one of the three major deep learning frameworks."
+Jupyter,https://jupyter.org/,"Project Jupyter (Fernando Pérez, Brian Granger)",2014,"1, 6, 8",100,Yes,"The notebook format and environment behind Colab, mixing code, text, and output in one document."
+Keras,https://keras.io/,François Chollet,2015,"1, 4",300,,"A high-level neural network API that runs on TensorFlow, JAX, or PyTorch."
+LangChain,https://www.langchain.com/,Harrison Chase,2022,"1, 2, 9, 10, 14",400,Yes,"A framework for building LLM applications by chaining prompts, models, and tools."
+Langflow,https://www.langflow.org/,"Logspace (now DataStax, part of IBM)",2023,9,400,,"A visual, drag-and-drop builder for agent and RAG workflows that can export them as Python apps."
+LangGraph,https://github.com/langchain-ai/langgraph,LangChain Inc.,2024,9,400,,"A LangChain library for building agents as graphs of steps with state, named as an alternative to CrewAI."
+LIAR Dataset,https://huggingface.co/datasets/ucsbnlp/liar,William Yang Wang,2017,12,220,,"About 12,800 short political statements from PolitiFact, each labeled on a six-point truth scale."
+Librosa,https://librosa.org/,Brian McFee,2015,11,210,Yes,"A Python library for audio analysis, used to extract features such as MFCCs from voice recordings."
+LIME,https://github.com/marcotcr/lime,Marco Tulio Ribeiro et al. (University of Washington),2016,"3, 13",620,,A library that explains individual predictions by fitting a simple model around each one.
+Llama,https://www.llama.com/,Meta AI,2023,"1, 8, 9, 12",320,,"Meta’s family of open-weight language models, available through Hugging Face."
+LYNX,https://huggingface.co/PatronusAI/Llama-3-Patronus-Lynx-8B-Instruct,Patronus AI,2024,10,520,,"A model that checks whether an answer is faithful to its source, used for hallucination detection."
+Matplotlib,https://matplotlib.org/,John Hunter,2003,"1, 3, 6, 8, 13",200,Yes,"The standard Python plotting library, used for the book’s charts."
+Mermaid,https://mermaid.js.org/,Knut Sveidqvist,2014,2,100,,A text format for diagrams; the book’s byo_diagram tool writes Mermaid and renders it.
+Microsoft Agent Framework,https://github.com/microsoft/agent-framework,Microsoft,2025,9,400,,"Microsoft’s open source framework for single and multi-agent apps, the successor to AutoGen and Semantic Kernel."
+Milvus,https://milvus.io/,Zilliz,2019,2,500,,"A scalable vector database built for distributed, real-time similarity search."
+Mistral,https://huggingface.co/mistralai,Mistral AI,2023,"8, 9",320,,"Mistral AI’s open-weight LLMs, including the Mixtral mixture-of-experts models."
+MIT License,https://opensource.org/licenses/MIT,Massachusetts Institute of Technology,1988,"9, 14",610,,A short permissive license that allows reuse and modification with few conditions.
+MLflow,https://mlflow.org/,Databricks,2018,"12, 13",510,,"A platform for tracking experiments, packaging models, and recording the runs behind them."
+MNIST,https://yann.lecun.com/exdb/mnist/,Yann LeCun et al.,1998,"4, 5, 6",220,Yes,"70,000 images of handwritten digits, the classic first dataset for neural networks; EMNIST extends it to letters."
+Model Cards,https://huggingface.co/docs/hub/model-cards,Margaret Mitchell et al. (Google); Hugging Face format,2019,"F, I, 1, 4, 10, 12, 13, 14",620,Yes,"Short documents that state a model’s intended use, evaluation, and limits; the book writes one for the LIAR model."
+Model Context Protocol (MCP),https://modelcontextprotocol.io/,Anthropic,2024,9,420,,"An open standard for connecting AI applications to tools and data with defined, auditable access."
+ModelScope Text-to-Video,https://huggingface.co/ali-vilab/text-to-video-ms-1.7b,Alibaba DAMO Academy,2023,8,320,Yes,"An open text-to-video diffusion model, run through Diffusers to make short clips."
+MT-Bench,https://github.com/lm-sys/FastChat,"LMSYS (UC Berkeley, UC San Diego, CMU)",2023,12,520,,A multi-turn benchmark where a strong model judges chatbot answers; its code is in LMSYS’s FastChat.
+NumPy,https://numpy.org/,Travis Oliphant,2006,"1, 2, 3, 6, 11, 13",200,Yes,The core library for arrays and numerical computing in Python.
+Opacus,https://opacus.ai/,Meta AI,2020,13,620,Yes,A library for training PyTorch models with differential privacy.
+OpenAI Agents SDK,https://github.com/openai/openai-agents-python,OpenAI,2025,9,400,,"A lightweight Python framework for agents that use tools, hand off tasks to each other, and enforce guardrails."
+OpenCV,https://opencv.org/,Intel Research,1999,"6, 11",210,Yes,"A computer vision library for image and video processing, used for frames, faces, and scene work."
+OpenSSF Scorecard,https://scorecard.dev/,Open Source Security Foundation,2020,10,600,,A tool that rates the security practices of open source projects you depend on.
+OpenVoice,https://github.com/myshell-ai/OpenVoice,MyShell and MIT (Qin et al.),2023,11,320,,An open voice cloning model that copies a voice from a short sample.
+Optuna,https://optuna.org/,Preferred Networks,2018,4,510,,"A hyperparameter search library, used to tune learning rate and batch size."
+pandas,https://pandas.pydata.org/,Wes McKinney,2008,"1, 2, 3, 6, 9, 13",200,Yes,"The DataFrame library for loading, cleaning, and analyzing tabular data."
+Pillow,https://python-pillow.org/,Alex Clark and contributors (fork of PIL),2010,"4, 6",210,Yes,"The Python imaging library, used to load and convert images."
+PyMuPDF,https://pymupdf.readthedocs.io/,Artifex (started by Jorj X. McKie and Ruikai Liu),2012,7,200,Yes,"A fast PDF reader, used to pull text from PDFs for question answering."
+PySceneDetect,https://www.scenedetect.com/,Brandon Castellano,2014,11,300,,"A tool that finds scene cuts in video, used to split clips for analysis."
+Python,https://www.python.org/,Guido van Rossum,1991,"I, 1, 2, 3, 4, 9, 11, 12",100,Yes,The programming language used throughout the book and across most AI tools.
+PyTorch,https://pytorch.org/,Meta AI (Facebook AI Research),2016,"I, 1, 4, 5, 6, 7, 8, 11, 12, 13",300,Yes,"The deep learning framework behind most of the book’s neural network, speech, vision, and fine-tuning code."
+PyTorch Lightning,https://lightning.ai/,William Falcon (Lightning AI),2019,3,300,,"A wrapper that organizes PyTorch training loops, named as a starting point for reinforcement learning work."
+Qwen,https://huggingface.co/Qwen,Alibaba Cloud,2023,2,320,,"Alibaba’s family of open-weight LLMs, one of the router options for the data prep examples."
+Ray,https://www.ray.io/,UC Berkeley RISELab (now Anyscale),2017,"4, 14",510,,A framework for distributed Python; its Ray Tune library automates hyperparameter search.
+scikit-learn,https://scikit-learn.org/,David Cournapeau,2007,"I, 1, 2, 3, 13, 14",310,Yes,"The classical machine learning library behind the regression, Naive Bayes, random forest, k-means, and PCA examples."
+SciPy,https://scipy.org/,"Travis Oliphant, Eric Jones, Pearu Peterson",2001,"3, 11",200,,"Scientific computing routines for Python, including the signal and statistics tools under the audio work."
+Seaborn,https://seaborn.pydata.org/,Michael Waskom,2012,8,200,,A statistical plotting library built on Matplotlib; its flights dataset feeds a forecasting example.
+Semgrep,https://semgrep.dev/,"Semgrep, Inc. (formerly r2c)",2020,10,600,,A pattern-based static analyzer for finding bugs and security issues in code.
+Sentence Transformers,https://sbert.net/,"UKP Lab, TU Darmstadt (Nils Reimers)",2019,5,300,Yes,A library of models that turn sentences into embeddings for similarity search.
+SHAP,https://github.com/shap/shap,Scott Lundberg (University of Washington),2017,"1, 3, 13",620,Yes,"A library that explains a model’s predictions by each feature’s contribution, used to probe bias."
+SonarLint (SonarQube for IDE),https://www.sonarsource.com/products/sonarlint/,SonarSource,2015,10,600,,An editor plugin that flags bugs and security issues as you code.
+spaCy,https://spacy.io/,Explosion AI,2015,2,200,Yes,"An NLP library for tokenizing text and recognizing entities, used to pseudonymize personal data."
+SpeechBrain,https://speechbrain.github.io/,SpeechBrain Team,2021,11,300,Yes,"A PyTorch toolkit for speech, used to extract speaker embeddings for voice cloning."
+SpeechT5,https://huggingface.co/microsoft/speecht5_tts,Microsoft,2022,"11, 12",320,Yes,"A T5-style model for speech tasks, used for text-to-speech in the voice cloning example."
+SQuAD,https://rajpurkar.github.io/SQuAD-explorer/,Stanford (Rajpurkar et al.),2016,7,520,,"A question answering dataset built from Wikipedia, the training data behind the QA model."
+SST-2 (Stanford Sentiment Treebank),https://nlp.stanford.edu/sentiment/,Stanford (Socher et al.),2013,7,520,,"Movie review sentences labeled positive or negative, the data behind the default sentiment model."
+Stable Diffusion,https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5,"CompVis, Runway, and Stability AI",2022,"I, 1, 8",320,Yes,An open text-to-image model; version 1.5 makes many of the book’s images.
+Stable-Baselines3,https://github.com/DLR-RM/stable-baselines3,DLR-RM (Raffin et al.),2020,3,300,,Reliable implementations of reinforcement learning algorithms in PyTorch.
+Steam Games Dataset,https://huggingface.co/datasets/FronkonGames/steam-games-dataset,Fronkon Games,2023,9,220,Yes,"Metadata for tens of thousands of Steam games, used for the agents’ game design examples."
+StyleGAN,https://github.com/NVlabs/stylegan3,NVIDIA (Karras et al.),2019,8,320,,"NVIDIA’s GAN family for high-resolution, realistic images such as faces."
+Superheroes Dataset,https://kaggle.com/datasets/claudiodavi/superhero-set,Claudio Davi,2016,"2, 3",220,,"Traits and powers of hundreds of characters from SuperHeroDB, the running dataset for data prep and classical ML."
+T5,https://huggingface.co/google-t5/t5-small,Google Research,2019,"8, 12",320,Yes,"A transformer that treats every task as text-to-text, fine-tuned here to label statements by factuality."
+TensorFlow,https://www.tensorflow.org/,Google Brain,2015,"I, 1, 4, 6, 14",300,,Google’s framework for building and deploying machine learning models.
+torchvision,https://pytorch.org/vision/,PyTorch team (Meta AI),2016,"4, 6",300,Yes,"PyTorch’s companion library of vision datasets, transforms, and pretrained models."
+Transformers (Hugging Face),https://huggingface.co/docs/transformers,Hugging Face,2019,"F, 1, 7, 8, 10, 11, 12",300,Yes,"The library for loading and running pretrained models for text, vision, and speech, often in one pipeline() call."
+TruthfulQA,https://github.com/sylinrl/TruthfulQA,"Stephanie Lin, Jacob Hilton, Owain Evans",2021,12,520,,A benchmark of questions that tempt models to repeat common misconceptions.
+Ultralytics YOLO,https://docs.ultralytics.com/,Ultralytics,2023,"6, 11",320,Yes,"Real-time object detection models, used to find and label people and objects in video frames."
+Whisper,https://github.com/openai/whisper,OpenAI,2022,11,320,Yes,An open speech recognition model that transcribes and translates audio in many languages.
